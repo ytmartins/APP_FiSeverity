@@ -1,5 +1,7 @@
 # FiSeverity
 
+![FiSeverity demo showing the July 2020 wildfire analysis, map, and burn severity legend](assets/proenca-a-nova-demo.gif)
+
 FiSeverity is a Google Earth Engine tool for mapping wildfire burn severity from Sentinel-2 satellite imagery. It compares imagery from before and after a fire to show where the landscape changed most, helping GIS analysts and land managers prioritize areas for closer review.
 
 [Explore the Portugal case study](docs/proenca-a-nova.md) · [Run in Earth Engine](docs/earth-engine-quickstart.md) · [Review the method and limitations](docs/methodology.md)
